@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: 'Comic Sans MS', cursive;
+  overflow: hidden;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  text-align: center;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px white; }
+  to { text-shadow: 0 0 25px red; }
+}
+
+/* Cake */
+.cake {
+  position: relative;
+  width: 150px;
+  height: 100px;
+  background: #8b4513;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.cream {
+  position: absolute;
+  top: -20px;
+  width: 150px;
+  height: 40px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.candle {
+  position: absolute;
+  top: -60px;
+  left: 65px;
+  width: 20px;
+  height: 60px;
+  background: pink;
+  border-radius: 5px;
+}
+
+.flame {
+  position: absolute;
+  top: -80px;
+  left: 70px;
+  width: 15px;
+  height: 20px;
+  background: orange;
+  border-radius: 50%;
+  animation: flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(1.2); opacity: 0.7; }
+}
+
+/* Button */
+button {
+  margin-top: 40px;
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 20px;
+  font-size: 24px;
+  color: white;
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday moti❤️</h1>
+
+<div class="cake">
+  <div class="cream"></div>
+  <div class="candle"></div>
+  <div class="flame"></div>
+</div>
+
+<button onclick="goToPage()">Click for Surprise 🎁</button>
+
+<script>
+function goToPage() {
+  window.location.href = "surprise.html";
+}
+</script>
+
+</body>
+</html>
